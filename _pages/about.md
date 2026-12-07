@@ -15,6 +15,7 @@ I am **Yongjie Liu (刘勇杰)**, an undergraduate student majoring in Artificia
 **Email**: yjliu.swufe@outlook.com
 
 # 🔥 News
+- *2026.12*: &nbsp;🥈 Won the **Silver Medal** at the 2026 ICPC Asia Shanghai Regional Contest!
 - *2026.07*: &nbsp;🏆 Won the **Global Champion** (Team Leader) at the **2026 TE AI CUP**!
 - *2026.06*: &nbsp;🥉 Won the **Bronze Medal** at the 2026 ICPC Chongqing Provincial Programming Contest!
 - *2026.06*: &nbsp;🎉🎉 Our project **YuJian**, an AI bidirectional sign-language translation and generation system, won the **provincial second prize** in the China Collegiate Computing Design Competition!
@@ -26,6 +27,7 @@ I am **Yongjie Liu (刘勇杰)**, an undergraduate student majoring in Artificia
 ⌛️Coming soon....
 
 # 🎖 Honors and Awards
+- *2026.12* &nbsp;**Silver Medal**, 2026 ICPC Asia Shanghai Regional Contest, **Regional Level**
 - *2026.07* &nbsp;**Global Champion** (Team Leader), 2026 TE AI CUP (Industry-University Collaboration), Global Competition
 - *2026.06* &nbsp;**Bronze Medal**, 2026 ICPC Chongqing Provincial Programming Contest, **Provincial Level**
 - *2026.06* &nbsp;**Second Prize**, China Collegiate Computing Design Competition, **Provincial Level**
